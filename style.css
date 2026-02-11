@@ -1,0 +1,367 @@
+:root{
+    --maincolor: rgb(189, 140, 76);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.container{
+    max-width: 1240px;
+    margin: auto;
+    padding: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+
+.logo{
+    color: var(--maincolor);
+    font-weight: 600;
+    font-style: italic;
+    font-family: cursive;
+    font-size: 25px;
+}
+
+.links ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.links ul li{
+    list-style: none;
+    
+}
+.links ul li a{
+    color: black;
+    text-decoration: none;
+}
+.links ul li a:hover{
+ text-decoration: underline;
+}
+
+.links button{
+    background-color: var(--maincolor);
+    color: white;
+    border: none;
+    width: 120px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.links button:hover{
+    scale: 1.1;
+    transition: all ease-in 400ms;
+    cursor: pointer;
+}
+
+@media (max-width: 500px){
+    .links{
+        display: none;
+    }
+}
+
+
+.hero-section{
+    background-image: url("https://plus.unsplash.com/premium_photo-1683129613576-cb27862274c2?q=80&w=1539&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    max-height: 700px;
+}
+.inner-hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    height: 100%;
+    
+}
+
+.inner-hero-section div{
+    max-width: 600px;
+    background-color: antiquewhite;
+    padding: 20px;
+    
+}
+.new-arrival{
+    letter-spacing: 4px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.inner-hero-section h1{
+    font-size: 50px;
+    color: var(--maincolor);
+    margin: 15px 0;
+}
+@media(max-width: 500px){
+    .inner-hero-section h1{
+        font-size: 30px;
+    }
+}
+.inner-para{
+    margin-bottom: 20px;
+    font-size: 18px;
+    opacity: 0.9;
+
+}
+.inner-hero-section button{
+    background-color: var(--maincolor);
+    color: white;
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.section-2{
+    padding: 40px 10px;
+}
+.inner-sec-1 h1, .inner-sec-1 p{
+    text-align: center;
+}
+
+.inner-sec-1 h1{
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.inner-sec-1 p{
+font-size: 18px;
+opacity: 0.9;
+}
+
+.inner-sec-2{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+    width: 100%;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+}
+.inner-sec-2 div{
+    width: 300px;
+    text-align: center;
+    flex: 0 0 auto;
+
+}
+.inner-sec-2 div img{
+    width: 100%;
+    height: 320px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+.section-3{
+    padding: 40px 10px;
+}
+
+.section-3 h1, .section-4 h1{
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.inner-sec-3{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+.inner-sec-3 > div{
+    width: 300px;
+    height: 350px;
+    flex: 0 0 auto;
+    border: 1px solid #ddd;
+    position: relative;
+}
+.inner-sec-3 > div img{
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    display: block;
+}
+
+.details{
+     background-color: #efeded;
+     padding: 10px;
+     height: 30%;
+     padding-bottom: 20px;
+}
+.details h3{
+    font-family: cursive;
+}
+.details h3, .details p{
+    margin-bottom: 5px;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.discount{
+    width: 50px;
+    height: 50px;
+    background-color: greenyellow;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.section-3 button{
+    background-color: var(--maincolor);
+    color: white;
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    margin: 20px auto;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-4{
+    padding: 40px 0px;
+}
+.inner-sec-4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-direction: column;
+    margin-top: 40px;
+}
+@media (min-width: 800px){
+    .inner-sec-4{
+        flex-direction: row;
+    }
+}
+
+.inner-card{
+    width: 310px;
+    height: 300px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    background-color: #fafafa;
+}
+
+.inner-card img{
+    width: 70px;
+    height: 70px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+.inner-card h3{
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 7px;
+}
+
+.inner-card p{
+    font-size: 16px;
+    font-weight: 500;
+    color: grey;
+    margin-top: 7px;
+}
+
+.section-5{
+    background-color: rgb(249, 236, 219);
+    padding: 40px 10px;
+}
+
+.form-section h1{
+    font-weight: 700;
+    font-size: 35px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: var(--maincolor);
+}
+
+@media(max-width: 500px){
+    .form-section h1{
+        font-size: 27px;
+    }
+}
+.form-section form{
+    max-width: 500px;
+    margin: 20px auto;
+}
+label, input, form button, textarea{
+    display: block;
+    width: 100%;
+    margin: 10px 0px;
+}
+
+input, form button{
+    height: 50px;
+    border-radius: 10px;
+}
+
+input{
+    border: 2px solid var(--maincolor);
+    outline: none;
+    padding: 10px;
+}
+
+textarea{
+    height: 180px;
+    border-radius: 10px;
+    max-width: 500px;
+    border: 2px solid var(--maincolor);
+    padding: 10px;
+    outline: none;
+}
+
+form button{
+    background-color: var(--maincolor);
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    margin-top: 20px;
+}
+
+label{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+footer{
+    padding: 50px 0px;
+}
+footer .logo h3, footer p{
+    text-align: center;
+}
+
+footer p{
+    font-size: 20px;
+    font-style: italic;
+    font-family: cursive;
+}
